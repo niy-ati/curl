@@ -1,0 +1,10 @@
+.dub/
+*.o
+*.obj
+*-example
+*.exe
+*.pdb
+*.lst
+libcurl.a
+version_check_example
+*_out.txt
